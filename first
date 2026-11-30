@@ -1,0 +1,6 @@
+cd just-play-lead-pipeline
+git init -b main
+git add -A
+git commit -m "feat: daily 60-lead youth sports pipeline"
+git remote add origin https://github.com/colbygarrison7-stack/just-play-lead-pipeline.git
+git push -u origin main
