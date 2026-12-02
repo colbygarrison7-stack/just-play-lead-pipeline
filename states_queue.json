@@ -1,0 +1,823 @@
+{
+  "current_index": 13,
+  "last_run_date": "2026-12-02",
+  "total_runs": 2,
+  "states": [
+    {
+      "code": "WA",
+      "name": "Washington",
+      "slug": "washington",
+      "usav_region": "Evergreen / Puget Sound",
+      "usav_directory_urls": [
+        "https://evergreenregion.org/club-directory/",
+        "https://psrvb.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/washington"
+      ],
+      "last_scraped": "2026-12-02T02:35:51",
+      "times_scraped": 2,
+      "last_basketball_page": 4,
+      "total_leads_found": 1
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "slug": "wisconsin",
+      "usav_region": "Badger",
+      "usav_directory_urls": [
+        "https://badgervolleyball.org/clubs/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/wisconsin"
+      ],
+      "last_scraped": "2026-12-02T02:36:00",
+      "times_scraped": 2,
+      "last_basketball_page": 1,
+      "total_leads_found": 2
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "slug": "florida",
+      "usav_region": "Florida",
+      "usav_directory_urls": [
+        "https://www.floridavolleyball.org/find-a-club/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/florida"
+      ],
+      "last_scraped": "2026-12-02T02:36:44",
+      "times_scraped": 2,
+      "last_basketball_page": 7,
+      "total_leads_found": 0
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "slug": "texas",
+      "usav_region": "Lone Star / North Texas",
+      "usav_directory_urls": [
+        "https://www.lsvolleyball.org/",
+        "https://ntrvolleyball.net/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/texas"
+      ],
+      "last_scraped": "2026-12-02T02:39:56",
+      "times_scraped": 2,
+      "last_basketball_page": 7,
+      "total_leads_found": 8
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "slug": "north-carolina",
+      "usav_region": "Carolina",
+      "usav_directory_urls": [
+        "https://www.carolinaregionvb.org/junior-clubs/",
+        "https://www.carolinaregionvb.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/north-carolina"
+      ],
+      "last_scraped": "2026-12-02T02:40:37",
+      "times_scraped": 2,
+      "last_basketball_page": 4,
+      "total_leads_found": 2
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "slug": "ohio",
+      "usav_region": "Ohio Valley",
+      "usav_directory_urls": [
+        "https://www.ovr.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/ohio"
+      ],
+      "last_scraped": "2026-12-02T02:40:38",
+      "times_scraped": 2,
+      "last_basketball_page": 2,
+      "total_leads_found": 1
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "slug": "massachusetts",
+      "usav_region": "New England",
+      "usav_directory_urls": [
+        "https://nevolleyball.org/junior-clubs/",
+        "https://nevolleyball.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/massachusetts"
+      ],
+      "last_scraped": "2026-12-02T02:41:07",
+      "times_scraped": 2,
+      "last_basketball_page": 2,
+      "total_leads_found": 1
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "slug": "colorado",
+      "usav_region": "Rocky Mountain",
+      "usav_directory_urls": [
+        "https://www.rmrvolleyball.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/colorado"
+      ],
+      "last_scraped": "2026-12-02T02:41:15",
+      "times_scraped": 2,
+      "last_basketball_page": 1,
+      "total_leads_found": 1
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "slug": "illinois",
+      "usav_region": "Great Lakes",
+      "usav_directory_urls": [
+        "https://greatlakesvolleyball.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/illinois"
+      ],
+      "last_scraped": "2026-12-02T02:42:25",
+      "times_scraped": 2,
+      "last_basketball_page": 4,
+      "total_leads_found": 5
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "slug": "california",
+      "usav_region": "Northern California / Southern California",
+      "usav_directory_urls": [
+        "https://ncva.com/",
+        "https://usavolleyball.org/scsn"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/california"
+      ],
+      "last_scraped": "2026-12-02T02:43:03",
+      "times_scraped": 2,
+      "last_basketball_page": 5,
+      "total_leads_found": 3
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "slug": "georgia",
+      "usav_region": "Southern",
+      "usav_directory_urls": [
+        "https://www.srva.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/georgia"
+      ],
+      "last_scraped": "2026-12-02T02:43:51",
+      "times_scraped": 2,
+      "last_basketball_page": 4,
+      "total_leads_found": 0
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "slug": "pennsylvania",
+      "usav_region": "Keystone",
+      "usav_directory_urls": [
+        "https://www.krva.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/pennsylvania"
+      ],
+      "last_scraped": "2026-12-02T02:44:15",
+      "times_scraped": 2,
+      "last_basketball_page": 3,
+      "total_leads_found": 5
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "slug": "michigan",
+      "usav_region": "Lakeshore",
+      "usav_directory_urls": [
+        "https://www.lakeshorevolleyball.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/michigan"
+      ],
+      "last_scraped": "2026-12-02T02:44:29",
+      "times_scraped": 2,
+      "last_basketball_page": 0,
+      "total_leads_found": 2
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "slug": "virginia",
+      "usav_region": "Old Dominion / Chesapeake",
+      "usav_directory_urls": [
+        "https://www.odrvb.org/",
+        "https://www.chrva.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/virginia"
+      ],
+      "last_scraped": "2026-12-02T02:24:24",
+      "times_scraped": 1,
+      "last_basketball_page": 5,
+      "total_leads_found": 1
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "slug": "maryland",
+      "usav_region": "Chesapeake",
+      "usav_directory_urls": [
+        "https://www.chrva.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/maryland"
+      ],
+      "last_scraped": "2026-12-02T02:25:01",
+      "times_scraped": 1,
+      "last_basketball_page": 5,
+      "total_leads_found": 4
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "slug": "new-jersey",
+      "usav_region": "Garden Empire",
+      "usav_directory_urls": [
+        "https://www.geva.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/new-jersey"
+      ],
+      "last_scraped": "2026-12-02T02:26:18",
+      "times_scraped": 1,
+      "last_basketball_page": 5,
+      "total_leads_found": 3
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "slug": "new-york",
+      "usav_region": "Garden Empire / Excelsior / Western Empire",
+      "usav_directory_urls": [
+        "https://www.geva.org/",
+        "https://xlvball.org/",
+        "https://www.wevavolleyball.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/new-york"
+      ],
+      "last_scraped": "2026-12-02T02:27:08",
+      "times_scraped": 1,
+      "last_basketball_page": 5,
+      "total_leads_found": 2
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "slug": "arizona",
+      "usav_region": "Arizona",
+      "usav_directory_urls": [
+        "https://www.azregionvolleyball.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/arizona"
+      ],
+      "last_scraped": "2026-12-02T02:27:37",
+      "times_scraped": 1,
+      "last_basketball_page": 3,
+      "total_leads_found": 0
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "slug": "minnesota",
+      "usav_region": "North Country",
+      "usav_directory_urls": [
+        "https://www.ncrusav.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/minnesota"
+      ],
+      "last_scraped": "2026-12-02T02:28:04",
+      "times_scraped": 1,
+      "last_basketball_page": 3,
+      "total_leads_found": 2
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "slug": "indiana",
+      "usav_region": "Hoosier",
+      "usav_directory_urls": [
+        "https://hoovb.com/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/indiana"
+      ],
+      "last_scraped": "2026-12-02T02:28:19",
+      "times_scraped": 1,
+      "last_basketball_page": 2,
+      "total_leads_found": 1
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "slug": "tennessee",
+      "usav_region": "Southern / Delta",
+      "usav_directory_urls": [
+        "https://www.srva.org/",
+        "https://www.deltavolleyball.net/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/tennessee"
+      ],
+      "last_scraped": "2026-12-02T02:28:42",
+      "times_scraped": 1,
+      "last_basketball_page": 4,
+      "total_leads_found": 1
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "slug": "missouri",
+      "usav_region": "Gateway / Heart of America",
+      "usav_directory_urls": [
+        "https://www.gatewayvb.org/",
+        "https://www.hoavb.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/missouri"
+      ],
+      "last_scraped": "2026-12-02T02:29:05",
+      "times_scraped": 1,
+      "last_basketball_page": 2,
+      "total_leads_found": 0
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "slug": "kansas",
+      "usav_region": "Heart of America",
+      "usav_directory_urls": [
+        "https://www.hoavb.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/kansas"
+      ],
+      "last_scraped": "2026-12-02T02:29:17",
+      "times_scraped": 1,
+      "last_basketball_page": 1,
+      "total_leads_found": 0
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "slug": "oregon",
+      "usav_region": "Columbia Empire",
+      "usav_directory_urls": [
+        "https://www.cevaregion.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/oregon"
+      ],
+      "last_scraped": "2026-12-02T02:29:35",
+      "times_scraped": 1,
+      "last_basketball_page": 3,
+      "total_leads_found": 1
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "slug": "south-carolina",
+      "usav_region": "Palmetto",
+      "usav_directory_urls": [
+        "https://www.palmettovb.com/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/south-carolina"
+      ],
+      "last_scraped": "2026-12-02T02:30:01",
+      "times_scraped": 1,
+      "last_basketball_page": 5,
+      "total_leads_found": 1
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "slug": "kentucky",
+      "usav_region": "Pioneer",
+      "usav_directory_urls": [
+        "https://www.pioneervb.com/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/kentucky"
+      ],
+      "last_scraped": "2026-12-02T02:30:27",
+      "times_scraped": 1,
+      "last_basketball_page": 2,
+      "total_leads_found": 1
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "slug": "utah",
+      "usav_region": "Intermountain",
+      "usav_directory_urls": [
+        "https://www.imvolleyball.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/utah"
+      ],
+      "last_scraped": "2026-12-02T02:30:44",
+      "times_scraped": 1,
+      "last_basketball_page": 1,
+      "total_leads_found": 2
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "slug": "iowa",
+      "usav_region": "Iowa",
+      "usav_directory_urls": [
+        "https://www.iavbreg.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/iowa"
+      ],
+      "last_scraped": "2026-12-02T02:30:51",
+      "times_scraped": 1,
+      "last_basketball_page": 1,
+      "total_leads_found": 0
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "slug": "nebraska",
+      "usav_region": "Great Plains",
+      "usav_directory_urls": [
+        "https://www.gpvb.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/nebraska"
+      ],
+      "last_scraped": "2026-12-02T02:30:56",
+      "times_scraped": 1,
+      "last_basketball_page": 1,
+      "total_leads_found": 0
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "slug": "oklahoma",
+      "usav_region": "Oklahoma",
+      "usav_directory_urls": [
+        "https://www.okrva.com/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/oklahoma"
+      ],
+      "last_scraped": "2026-12-02T02:31:35",
+      "times_scraped": 1,
+      "last_basketball_page": 1,
+      "total_leads_found": 1
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "slug": "louisiana",
+      "usav_region": "Bayou",
+      "usav_directory_urls": [
+        "https://www.bayouvolleyball.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/louisiana"
+      ],
+      "last_scraped": "2026-12-02T02:31:40",
+      "times_scraped": 1,
+      "last_basketball_page": 1,
+      "total_leads_found": 0
+    },
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "slug": "alabama",
+      "usav_region": "Southern / Gulf Coast",
+      "usav_directory_urls": [
+        "https://www.srva.org/",
+        "https://www.gulfcoastvolleyball.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/alabama"
+      ],
+      "last_scraped": "2026-12-02T02:32:00",
+      "times_scraped": 1,
+      "last_basketball_page": 1,
+      "total_leads_found": 0
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "slug": "connecticut",
+      "usav_region": "New England",
+      "usav_directory_urls": [
+        "https://nevolleyball.org/junior-clubs/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/connecticut"
+      ],
+      "last_scraped": "2026-12-02T02:32:39",
+      "times_scraped": 1,
+      "last_basketball_page": 4,
+      "total_leads_found": 1
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "slug": "nevada",
+      "usav_region": "Southern California / Northern California",
+      "usav_directory_urls": [
+        "https://usavolleyball.org/scsn",
+        "https://ncva.com/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/nevada"
+      ],
+      "last_scraped": "2026-12-02T02:32:46",
+      "times_scraped": 1,
+      "last_basketball_page": 2,
+      "total_leads_found": 0
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "slug": "idaho",
+      "usav_region": "Evergreen / Intermountain",
+      "usav_directory_urls": [
+        "https://evergreenregion.org/club-directory/",
+        "https://www.imvolleyball.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/idaho"
+      ],
+      "last_scraped": "2026-12-02T02:33:02",
+      "times_scraped": 1,
+      "last_basketball_page": 1,
+      "total_leads_found": 3
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "slug": "arkansas",
+      "usav_region": "Delta",
+      "usav_directory_urls": [
+        "https://www.deltavolleyball.net/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/arkansas"
+      ],
+      "last_scraped": "2026-12-02T02:33:08",
+      "times_scraped": 1,
+      "last_basketball_page": 1,
+      "total_leads_found": 0
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "slug": "mississippi",
+      "usav_region": "Delta / Gulf Coast",
+      "usav_directory_urls": [
+        "https://www.deltavolleyball.net/",
+        "https://www.gulfcoastvolleyball.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/mississippi"
+      ],
+      "last_scraped": "2026-12-02T02:33:12",
+      "times_scraped": 1,
+      "last_basketball_page": 1,
+      "total_leads_found": 0
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "slug": "new-mexico",
+      "usav_region": "Sun Country",
+      "usav_directory_urls": [
+        "https://www.suncountryvb.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/new-mexico"
+      ],
+      "last_scraped": "2026-12-02T02:33:37",
+      "times_scraped": 1,
+      "last_basketball_page": 1,
+      "total_leads_found": 0
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "slug": "hawaii",
+      "usav_region": "Aloha / Moku O Keawe",
+      "usav_directory_urls": [
+        "https://aloharegionvolleyball.com/",
+        "https://www.mokuregion.com/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/hawaii"
+      ],
+      "last_scraped": "2026-12-02T02:33:47",
+      "times_scraped": 1,
+      "last_basketball_page": 1,
+      "total_leads_found": 1
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "slug": "montana",
+      "usav_region": "Evergreen",
+      "usav_directory_urls": [
+        "https://evergreenregion.org/club-directory/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/montana"
+      ],
+      "last_scraped": "2026-12-02T02:34:02",
+      "times_scraped": 1,
+      "last_basketball_page": 1,
+      "total_leads_found": 0
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "slug": "new-hampshire",
+      "usav_region": "New England",
+      "usav_directory_urls": [
+        "https://nevolleyball.org/junior-clubs/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/new-hampshire"
+      ],
+      "last_scraped": "2026-12-02T02:34:15",
+      "times_scraped": 1,
+      "last_basketball_page": 1,
+      "total_leads_found": 0
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "slug": "rhode-island",
+      "usav_region": "New England",
+      "usav_directory_urls": [
+        "https://nevolleyball.org/junior-clubs/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/rhode-island"
+      ],
+      "last_scraped": "2026-12-02T02:34:31",
+      "times_scraped": 1,
+      "last_basketball_page": 2,
+      "total_leads_found": 2
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "slug": "maine",
+      "usav_region": "New England",
+      "usav_directory_urls": [
+        "https://nevolleyball.org/junior-clubs/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/maine"
+      ],
+      "last_scraped": "2026-12-02T02:34:44",
+      "times_scraped": 1,
+      "last_basketball_page": 1,
+      "total_leads_found": 0
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "slug": "vermont",
+      "usav_region": "New England",
+      "usav_directory_urls": [
+        "https://nevolleyball.org/junior-clubs/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/vermont"
+      ],
+      "last_scraped": "2026-12-02T02:34:54",
+      "times_scraped": 1,
+      "last_basketball_page": 1,
+      "total_leads_found": 0
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "slug": "delaware",
+      "usav_region": "Chesapeake / Keystone",
+      "usav_directory_urls": [
+        "https://www.chrva.org/",
+        "https://www.krva.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/delaware"
+      ],
+      "last_scraped": "2026-12-02T02:35:09",
+      "times_scraped": 1,
+      "last_basketball_page": 1,
+      "total_leads_found": 0
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "slug": "west-virginia",
+      "usav_region": "Ohio Valley",
+      "usav_directory_urls": [
+        "https://www.ovr.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/west-virginia"
+      ],
+      "last_scraped": "2026-12-02T02:35:16",
+      "times_scraped": 1,
+      "last_basketball_page": 1,
+      "total_leads_found": 0
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "slug": "south-dakota",
+      "usav_region": "North Country",
+      "usav_directory_urls": [
+        "https://www.ncrusav.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/south-dakota"
+      ],
+      "last_scraped": "2026-12-02T02:35:19",
+      "times_scraped": 1,
+      "last_basketball_page": 1,
+      "total_leads_found": 0
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "slug": "north-dakota",
+      "usav_region": "North Country",
+      "usav_directory_urls": [
+        "https://www.ncrusav.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/north-dakota"
+      ],
+      "last_scraped": "2026-12-02T02:35:23",
+      "times_scraped": 1,
+      "last_basketball_page": 1,
+      "total_leads_found": 0
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "slug": "wyoming",
+      "usav_region": "Rocky Mountain",
+      "usav_directory_urls": [
+        "https://www.rmrvolleyball.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/wyoming"
+      ],
+      "last_scraped": "2026-12-02T02:35:26",
+      "times_scraped": 1,
+      "last_basketball_page": 1,
+      "total_leads_found": 0
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "slug": "alaska",
+      "usav_region": "Alaska",
+      "usav_directory_urls": [
+        "https://alaskavolleyball.org/"
+      ],
+      "basketball_directory_urls": [
+        "https://www.travelteamfinder.com/teams/state/alaska"
+      ],
+      "last_scraped": "2026-12-02T02:35:29",
+      "times_scraped": 1,
+      "last_basketball_page": 1,
+      "total_leads_found": 0
+    }
+  ]
+}

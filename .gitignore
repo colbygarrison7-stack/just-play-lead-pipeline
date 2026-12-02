@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+credentials/*.json
+!credentials/.gitkeep
+logs/*.log
+logs/*.pid
+output/*.csv
+output/*.json
+!output/seen_domains.json
