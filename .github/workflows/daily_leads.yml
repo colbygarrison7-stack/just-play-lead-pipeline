@@ -1,0 +1,81 @@
+name: Daily 60 Youth Sports Leads
+
+on:
+  schedule:
+    # 6:00 AM PST (14:00 UTC) every day
+    - cron: "0 14 * * *"
+  workflow_dispatch:
+    inputs:
+      target_leads:
+        description: "Number of net-new leads to scrape and append"
+        required: false
+        default: "60"
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-and-sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Unpack pipeline zip on first run
+        run: |
+          if [ -f "just-play-lead-pipeline.zip" ] && [ ! -f "run_daily.py" ]; then
+            unzip -o just-play-lead-pipeline.zip -x ".github/*"
+            rm -f just-play-lead-pipeline.zip
+          fi
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Install Playwright Chromium
+        run: |
+          playwright install chromium
+
+      - name: Run daily lead-generation pipeline
+        env:
+          GOOGLE_SHEET_ID: ${{ vars.GOOGLE_SHEET_ID || '1ZVhG3SoyXRK6X0WooUTs6mifsCXhiN23n94UAanzvMQ' }}
+          GOOGLE_WORKSHEET_NAME: ${{ vars.GOOGLE_WORKSHEET_NAME || 'Just Play Lead Pipeline' }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          REQUEST_DELAY_SECONDS: "0.25"
+          ENABLE_PLAYWRIGHT: "true"
+        run: |
+          TARGET="${{ github.event.inputs.target_leads || '60' }}"
+          python run_daily.py --target "${TARGET}"
+
+      - name: Persist state rotation queue & unpacked files
+        run: |
+          git config user.name "Just Play Lead Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A -- ':!.github'
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update states queue after daily lead run ($(date -u +%Y-%m-%d))"
+            git push
+          else
+            echo "No queue changes to commit."
+          fi
+
+      - name: Upload run CSV/JSON & logs as workflow artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-leads-${{ github.run_id }}
+          path: |
+            output/leads_*.csv
+            output/leads_*.json
+            logs/pipeline.log
+          retention-days: 14
