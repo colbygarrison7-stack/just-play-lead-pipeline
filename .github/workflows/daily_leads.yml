@@ -24,11 +24,15 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Unpack pipeline zip on first run
+            - name: Unpack pipeline zip on first run
         run: |
-          if [ -f "just-play-lead-pipeline.zip" ] && [ ! -f "run_daily.py" ]; then
-            unzip -o just-play-lead-pipeline.zip -x ".github/*"
-            rm -f just-play-lead-pipeline.zip
+          if [ ! -f "run_daily.py" ]; then
+            for z in just-play-lead-pipeline*.zip; do
+              if [ -f "$z" ]; then
+                unzip -o "$z" -x ".github/*"
+                rm -f "$z"
+              fi
+            done
           fi
 
       - name: Set up Python 3.12
