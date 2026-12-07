@@ -1,7 +1,7 @@
 {
   "current_index": 13,
-  "last_run_date": "2026-12-06",
-  "total_runs": 7,
+  "last_run_date": "2026-12-07",
+  "total_runs": 8,
   "states": [
     {
       "code": "WA",
@@ -15,8 +15,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/washington"
       ],
-      "last_scraped": "2026-12-06T14:45:07",
-      "times_scraped": 7,
+      "last_scraped": "2026-12-07T14:59:08",
+      "times_scraped": 8,
       "last_basketball_page": 4,
       "total_leads_found": 1
     },
@@ -31,8 +31,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/wisconsin"
       ],
-      "last_scraped": "2026-12-06T14:45:08",
-      "times_scraped": 7,
+      "last_scraped": "2026-12-07T14:59:09",
+      "times_scraped": 8,
       "last_basketball_page": 1,
       "total_leads_found": 2
     },
@@ -47,8 +47,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/florida"
       ],
-      "last_scraped": "2026-12-06T14:45:10",
-      "times_scraped": 7,
+      "last_scraped": "2026-12-07T14:59:10",
+      "times_scraped": 8,
       "last_basketball_page": 14,
       "total_leads_found": 2
     },
@@ -64,8 +64,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/texas"
       ],
-      "last_scraped": "2026-12-06T14:45:20",
-      "times_scraped": 7,
+      "last_scraped": "2026-12-07T14:59:17",
+      "times_scraped": 8,
       "last_basketball_page": 12,
       "total_leads_found": 15
     },
@@ -81,8 +81,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/north-carolina"
       ],
-      "last_scraped": "2026-12-06T14:45:23",
-      "times_scraped": 7,
+      "last_scraped": "2026-12-07T14:59:22",
+      "times_scraped": 8,
       "last_basketball_page": 4,
       "total_leads_found": 2
     },
@@ -97,8 +97,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/ohio"
       ],
-      "last_scraped": "2026-12-06T14:45:23",
-      "times_scraped": 7,
+      "last_scraped": "2026-12-07T14:59:23",
+      "times_scraped": 8,
       "last_basketball_page": 2,
       "total_leads_found": 1
     },
@@ -114,8 +114,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/massachusetts"
       ],
-      "last_scraped": "2026-12-06T14:45:26",
-      "times_scraped": 7,
+      "last_scraped": "2026-12-07T14:59:24",
+      "times_scraped": 8,
       "last_basketball_page": 5,
       "total_leads_found": 3
     },
@@ -130,8 +130,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/colorado"
       ],
-      "last_scraped": "2026-12-06T14:45:27",
-      "times_scraped": 7,
+      "last_scraped": "2026-12-07T14:59:25",
+      "times_scraped": 8,
       "last_basketball_page": 1,
       "total_leads_found": 1
     },
@@ -146,8 +146,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/illinois"
       ],
-      "last_scraped": "2026-12-06T14:45:28",
-      "times_scraped": 7,
+      "last_scraped": "2026-12-07T14:59:26",
+      "times_scraped": 8,
       "last_basketball_page": 4,
       "total_leads_found": 5
     },
@@ -163,8 +163,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/california"
       ],
-      "last_scraped": "2026-12-06T14:45:29",
-      "times_scraped": 7,
+      "last_scraped": "2026-12-07T14:59:27",
+      "times_scraped": 8,
       "last_basketball_page": 15,
       "total_leads_found": 6
     },
@@ -179,8 +179,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/georgia"
       ],
-      "last_scraped": "2026-12-06T14:45:29",
-      "times_scraped": 7,
+      "last_scraped": "2026-12-07T14:59:27",
+      "times_scraped": 8,
       "last_basketball_page": 11,
       "total_leads_found": 2
     },
@@ -195,8 +195,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/pennsylvania"
       ],
-      "last_scraped": "2026-12-06T14:45:31",
-      "times_scraped": 7,
+      "last_scraped": "2026-12-07T14:59:29",
+      "times_scraped": 8,
       "last_basketball_page": 5,
       "total_leads_found": 7
     },
@@ -211,8 +211,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/michigan"
       ],
-      "last_scraped": "2026-12-06T14:45:33",
-      "times_scraped": 7,
+      "last_scraped": "2026-12-07T14:59:30",
+      "times_scraped": 8,
       "last_basketball_page": 3,
       "total_leads_found": 2
     },
@@ -228,8 +228,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/virginia"
       ],
-      "last_scraped": "2026-12-06T14:43:49",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:57:53",
+      "times_scraped": 7,
       "last_basketball_page": 10,
       "total_leads_found": 2
     },
@@ -244,8 +244,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/maryland"
       ],
-      "last_scraped": "2026-12-06T14:43:50",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:57:54",
+      "times_scraped": 7,
       "last_basketball_page": 6,
       "total_leads_found": 4
     },
@@ -260,8 +260,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/new-jersey"
       ],
-      "last_scraped": "2026-12-06T14:43:51",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:57:55",
+      "times_scraped": 7,
       "last_basketball_page": 6,
       "total_leads_found": 3
     },
@@ -278,8 +278,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/new-york"
       ],
-      "last_scraped": "2026-12-06T14:43:53",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:57:57",
+      "times_scraped": 7,
       "last_basketball_page": 12,
       "total_leads_found": 4
     },
@@ -294,8 +294,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/arizona"
       ],
-      "last_scraped": "2026-12-06T14:43:53",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:57:57",
+      "times_scraped": 7,
       "last_basketball_page": 3,
       "total_leads_found": 0
     },
@@ -310,8 +310,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/minnesota"
       ],
-      "last_scraped": "2026-12-06T14:43:54",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:57:58",
+      "times_scraped": 7,
       "last_basketball_page": 3,
       "total_leads_found": 2
     },
@@ -326,8 +326,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/indiana"
       ],
-      "last_scraped": "2026-12-06T14:43:56",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:57:59",
+      "times_scraped": 7,
       "last_basketball_page": 2,
       "total_leads_found": 1
     },
@@ -343,8 +343,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/tennessee"
       ],
-      "last_scraped": "2026-12-06T14:43:57",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:58:01",
+      "times_scraped": 7,
       "last_basketball_page": 4,
       "total_leads_found": 1
     },
@@ -360,8 +360,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/missouri"
       ],
-      "last_scraped": "2026-12-06T14:44:01",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:58:04",
+      "times_scraped": 7,
       "last_basketball_page": 2,
       "total_leads_found": 0
     },
@@ -376,8 +376,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/kansas"
       ],
-      "last_scraped": "2026-12-06T14:44:05",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:58:08",
+      "times_scraped": 7,
       "last_basketball_page": 1,
       "total_leads_found": 0
     },
@@ -392,8 +392,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/oregon"
       ],
-      "last_scraped": "2026-12-06T14:44:07",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:58:10",
+      "times_scraped": 7,
       "last_basketball_page": 3,
       "total_leads_found": 1
     },
@@ -408,8 +408,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/south-carolina"
       ],
-      "last_scraped": "2026-12-06T14:44:08",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:58:11",
+      "times_scraped": 7,
       "last_basketball_page": 5,
       "total_leads_found": 1
     },
@@ -424,8 +424,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/kentucky"
       ],
-      "last_scraped": "2026-12-06T14:44:09",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:58:11",
+      "times_scraped": 7,
       "last_basketball_page": 2,
       "total_leads_found": 1
     },
@@ -440,8 +440,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/utah"
       ],
-      "last_scraped": "2026-12-06T14:44:11",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:58:13",
+      "times_scraped": 7,
       "last_basketball_page": 1,
       "total_leads_found": 2
     },
@@ -456,8 +456,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/iowa"
       ],
-      "last_scraped": "2026-12-06T14:44:12",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:58:14",
+      "times_scraped": 7,
       "last_basketball_page": 1,
       "total_leads_found": 0
     },
@@ -472,8 +472,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/nebraska"
       ],
-      "last_scraped": "2026-12-06T14:44:13",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:58:16",
+      "times_scraped": 7,
       "last_basketball_page": 1,
       "total_leads_found": 0
     },
@@ -488,8 +488,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/oklahoma"
       ],
-      "last_scraped": "2026-12-06T14:44:26",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:58:29",
+      "times_scraped": 7,
       "last_basketball_page": 1,
       "total_leads_found": 1
     },
@@ -504,8 +504,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/louisiana"
       ],
-      "last_scraped": "2026-12-06T14:44:31",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:58:31",
+      "times_scraped": 7,
       "last_basketball_page": 1,
       "total_leads_found": 0
     },
@@ -521,8 +521,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/alabama"
       ],
-      "last_scraped": "2026-12-06T14:44:33",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:58:33",
+      "times_scraped": 7,
       "last_basketball_page": 1,
       "total_leads_found": 0
     },
@@ -537,8 +537,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/connecticut"
       ],
-      "last_scraped": "2026-12-06T14:44:34",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:58:34",
+      "times_scraped": 7,
       "last_basketball_page": 4,
       "total_leads_found": 1
     },
@@ -554,8 +554,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/nevada"
       ],
-      "last_scraped": "2026-12-06T14:44:35",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:58:35",
+      "times_scraped": 7,
       "last_basketball_page": 2,
       "total_leads_found": 0
     },
@@ -571,8 +571,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/idaho"
       ],
-      "last_scraped": "2026-12-06T14:44:37",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:58:38",
+      "times_scraped": 7,
       "last_basketball_page": 1,
       "total_leads_found": 3
     },
@@ -587,8 +587,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/arkansas"
       ],
-      "last_scraped": "2026-12-06T14:44:38",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:58:38",
+      "times_scraped": 7,
       "last_basketball_page": 1,
       "total_leads_found": 0
     },
@@ -604,8 +604,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/mississippi"
       ],
-      "last_scraped": "2026-12-06T14:44:39",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:58:39",
+      "times_scraped": 7,
       "last_basketball_page": 1,
       "total_leads_found": 0
     },
@@ -620,8 +620,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/new-mexico"
       ],
-      "last_scraped": "2026-12-06T14:44:50",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:58:52",
+      "times_scraped": 7,
       "last_basketball_page": 1,
       "total_leads_found": 0
     },
@@ -637,8 +637,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/hawaii"
       ],
-      "last_scraped": "2026-12-06T14:44:51",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:58:53",
+      "times_scraped": 7,
       "last_basketball_page": 1,
       "total_leads_found": 1
     },
@@ -653,8 +653,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/montana"
       ],
-      "last_scraped": "2026-12-06T14:44:52",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:58:54",
+      "times_scraped": 7,
       "last_basketball_page": 1,
       "total_leads_found": 0
     },
@@ -669,8 +669,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/new-hampshire"
       ],
-      "last_scraped": "2026-12-06T14:44:53",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:58:55",
+      "times_scraped": 7,
       "last_basketball_page": 1,
       "total_leads_found": 0
     },
@@ -685,8 +685,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/rhode-island"
       ],
-      "last_scraped": "2026-12-06T14:44:54",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:58:55",
+      "times_scraped": 7,
       "last_basketball_page": 2,
       "total_leads_found": 2
     },
@@ -701,8 +701,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/maine"
       ],
-      "last_scraped": "2026-12-06T14:44:54",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:58:56",
+      "times_scraped": 7,
       "last_basketball_page": 1,
       "total_leads_found": 0
     },
@@ -717,8 +717,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/vermont"
       ],
-      "last_scraped": "2026-12-06T14:44:55",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:58:57",
+      "times_scraped": 7,
       "last_basketball_page": 1,
       "total_leads_found": 0
     },
@@ -734,9 +734,9 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/delaware"
       ],
-      "last_scraped": "2026-12-06T14:44:57",
-      "times_scraped": 6,
-      "last_basketball_page": 0,
+      "last_scraped": "2026-12-07T14:59:02",
+      "times_scraped": 7,
+      "last_basketball_page": 1,
       "total_leads_found": 0
     },
     {
@@ -750,8 +750,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/west-virginia"
       ],
-      "last_scraped": "2026-12-06T14:44:58",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:59:03",
+      "times_scraped": 7,
       "last_basketball_page": 1,
       "total_leads_found": 0
     },
@@ -766,8 +766,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/south-dakota"
       ],
-      "last_scraped": "2026-12-06T14:44:59",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:59:04",
+      "times_scraped": 7,
       "last_basketball_page": 1,
       "total_leads_found": 0
     },
@@ -782,8 +782,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/north-dakota"
       ],
-      "last_scraped": "2026-12-06T14:44:59",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:59:05",
+      "times_scraped": 7,
       "last_basketball_page": 1,
       "total_leads_found": 0
     },
@@ -798,8 +798,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/wyoming"
       ],
-      "last_scraped": "2026-12-06T14:45:00",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:59:06",
+      "times_scraped": 7,
       "last_basketball_page": 1,
       "total_leads_found": 0
     },
@@ -814,8 +814,8 @@
       "basketball_directory_urls": [
         "https://www.travelteamfinder.com/teams/state/alaska"
       ],
-      "last_scraped": "2026-12-06T14:45:06",
-      "times_scraped": 6,
+      "last_scraped": "2026-12-07T14:59:06",
+      "times_scraped": 7,
       "last_basketball_page": 1,
       "total_leads_found": 0
     }
